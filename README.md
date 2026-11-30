@@ -1,9 +1,7 @@
 # Superstore Sales Analysis with Excel Pivot Tables
-
-An Excel analysis of the Superstore dataset that uses pivot tables to find which regions, products, customer segments, and discount levels drive profit, and where the business is losing money.
+Key takeaway: Discounts above 20% are linked to about $135K in losses, and two product groups, Tables and Bookcases, lose money outright. Technology products (Copiers, Phones, Accessories) drive most of the profit, and the West and East regions together earn about 70% of the total $286K.
 
 ## Project Overview
-
 The goal of this project is to answer five business questions with pivot tables and turn the results into practical recommendations.
 
 - **Tool used:** Microsoft Excel (Pivot Tables, Value Field Settings, Grouping)
@@ -12,6 +10,24 @@ The goal of this project is to answer five business questions with pivot tables 
 - **Total profit:** about $286K
 
 ## Dataset
+Data Preparation and Quality Checks
+
+Before analysis, I checked the dataset for common quality problems:
+
+| Check |	Result
+|---|---|
+| Duplicate rows |	None found |
+| Blank cells |	None found |
+| Inconsistent text (Segment, Region, Category, State) |	None found |
+| Data types (Sales, Quantity, Discount, Profit) |	All numeric, no errors
+
+No values were changed. The dataset contains 9,994 order lines.
+
+## Workbook preparation
+
+1. Converted the data range to an Excel Table (Ctrl+T).
+2. Adjusted column widths so all names and values are fully visible.
+3. Added a “Superstore” page header and set the print area so all columns fit one page width.
 
 Each row is one order line. The dataset has 14 columns:
 
@@ -69,7 +85,7 @@ Each row is one order line. The dataset has 14 columns:
 | 21% to 40% | 460 | -$35.8K |
 | Over 40% | 933 | -$99.6K |
 
-**Finding:** Discounts above 20% are the biggest cause of losses. Orders discounted by more than 20% lost about $135K in total.
+**Finding:** Heavy discounts are linked to the largest losses. Orders discounted by more than 20% lost about $135K in total.
 
 ### 5. Which states have the highest sales, and are they profitable?
 
@@ -87,10 +103,11 @@ Each row is one order line. The dataset has 14 columns:
 ## Recommendations
 
 1. **Cap discounts at around 20%.** Deeper discounts turn profitable sales into losses.
-2. **Fix or drop Tables and Bookcases.** Raise their prices, reduce discounts on them, or stop selling them.
-3. **Grow Technology sales.** Copiers, phones, and Accessories are the main profit drivers.
-4. **Focus on the West and East regions,** which earn the most profit.
-5. **Investigate Texas, Pennsylvania, and Florida.** Check whether heavy discounting or product mix is causing the losses there.
+2. **If orders discounted above 20% had at least broken even, total profit would have been roughly $135K higher which is about a 47% increase (illustration)**
+3. **Check whether discounting is behind the losses on Tables and Bookcases.** 
+4. **Grow Technology sales.** Copiers, phones, and Accessories are the main profit drivers.
+5. **Focus on the West and East regions,** which earn the most profit.
+6. **Investigate Texas, Pennsylvania, and Florida.** Check whether heavy discounting or product mix is causing the losses there.
 
 ## How to Use This Workbook
 
@@ -107,4 +124,6 @@ Each row is one order line. The dataset has 14 columns:
 
 ## Author
 
-Bola, aspiring data analyst. Feedback and suggestions are welcome.
+Bola Davies John, aspiring data analyst. Feedback and suggestions are welcome.
+
+bolaworld@gmail.com
