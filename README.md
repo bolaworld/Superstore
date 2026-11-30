@@ -1,5 +1,7 @@
 # Superstore Sales Analysis with Excel Pivot Tables
-Key takeaway: Discounts above 20% are linked to about $135K in losses, and two product groups, Tables and Bookcases, lose money outright. Technology products (Copiers, Phones, Accessories) drive most of the profit, and the West and East regions together earn about 70% of the total $286K.
+## Key takeaway:
+
+Discounts above 20% are linked to about $135K in losses, and two product groups, Tables and Bookcases, lose money outright. Technology products (Copiers, Phones, Accessories) drive most of the profit, and the West and East regions together earn about 70% of the total $286K.
 
 ## Project Overview
 The goal of this project is to answer five business questions with pivot tables and turn the results into practical recommendations.
@@ -66,6 +68,8 @@ Each row is one order line. The dataset has 14 columns:
 - **Most profitable:** Copiers ($55.6K), Phones ($44.5K) and Accessories ($41.9K).
 - **Loss-making:** Tables (-$17.7K), Bookcases (-$3.5K) and Supplies (-$1.2K).
 
+![Category and Sub-Category that are the most profitable, and the ones that lose money](https://github.com/bolaworld/Superstore/blob/main/images/Capture1.JPG)
+
 **Finding:** Technology products drive most of the profit, while Tables and Bookcases lose money.
 
 ### 3. Which customer segment buys the most?
@@ -75,6 +79,9 @@ Each row is one order line. The dataset has 14 columns:
 | Consumer | $1.16M | $134K | $224 |
 | Corporate | $706K | $92K | $234 |
 | Home Office | $430K | $60K | $241 |
+
+![Customer Segment (Consumer, Corporate, Home Office) that buys the most, 
+and the average sale per order line](https://github.com/bolaworld/Superstore/blob/main/images/Capture2.JPG)
 
 **Finding:** Consumers bring in the most revenue overall, but Home Office and Corporate customers spend more per order line.
 
@@ -105,7 +112,7 @@ Each row is one order line. The dataset has 14 columns:
 ## Recommendations
 
 1. **Cap discounts at around 20%.** Deeper discounts turn profitable sales into losses.
-2. **If orders discounted above 20% had at least broken even, total profit would have been roughly $135K higher which is about a 47% increase (illustration)**
+2. **As an illustration, if orders discounted above 20% had at least broken even, total profit would have been roughly $135K higher, which is about a 47% increase.**
 3. **Check whether discounting is behind the losses on Tables and Bookcases.** 
 4. **Grow Technology sales.** Copiers, phones, and Accessories are the main profit drivers.
 5. **Focus on the West and East regions,** which earn the most profit.
