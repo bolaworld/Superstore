@@ -57,6 +57,8 @@ Each row is one order line. The dataset has 14 columns:
 | Central | $501K | $40K |
 | South | $392K | $47K |
 
+![Sales and Profit by region](images/capture.jpg)
+
 **Finding:** The West leads on both sales and profit. Central sells more than South but earns less profit.
 
 ### 2. Which categories and sub-categories are most and least profitable?
