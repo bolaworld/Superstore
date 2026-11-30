@@ -57,7 +57,7 @@ Each row is one order line. The dataset has 14 columns:
 | Central | $501K | $40K |
 | South | $392K | $47K |
 
-![Sales and Profit by region](images/capture.jpg)
+![Sales and Profit by region](https://github.com/bolaworld/Superstore/blob/main/images/Capture.JPG)
 
 **Finding:** The West leads on both sales and profit. Central sells more than South but earns less profit.
 
